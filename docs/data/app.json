@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T03:20+00:00",
+ "aktualisiert": "2026-11-29T03:03+00:00",
  "mannschaft": "HSG Pohlheim",
  "liga": "Regionalliga Männer Hessen 2026/27",
  "live_ticker_url": "https://hbde-live.liga.nu/nuScoreLive/#/groups/492640",
@@ -9,16 +9,28 @@
    "rang": 1,
    "mannschaft": "HSG Gr.-Bieberau/Modau",
    "teamtable": "2202109",
-   "spiele": 9,
+   "spiele": 8,
    "s": 7,
    "u": 1,
-   "n": 1,
-   "tore": "302:249",
-   "diff": "+53",
-   "punkte": "15:3"
+   "n": 0,
+   "tore": "273:217",
+   "diff": "+56",
+   "punkte": "15:1"
   },
   {
    "rang": 2,
+   "mannschaft": "HSG Breckenh./Wallau/Massenh.",
+   "teamtable": "2202107",
+   "spiele": 10,
+   "s": 7,
+   "u": 1,
+   "n": 2,
+   "tore": "281:243",
+   "diff": "+38",
+   "punkte": "15:5"
+  },
+  {
+   "rang": 3,
    "mannschaft": "TSG Offenbach-Bürgel",
    "teamtable": "2202104",
    "spiele": 10,
@@ -30,88 +42,76 @@
    "punkte": "14:6"
   },
   {
-   "rang": 3,
-   "mannschaft": "HSG Breckenh./Wallau/Massenh.",
-   "teamtable": "2202107",
-   "spiele": 9,
-   "s": 6,
-   "u": 1,
-   "n": 2,
-   "tore": "254:219",
-   "diff": "+35",
-   "punkte": "13:5"
-  },
-  {
    "rang": 4,
    "mannschaft": "TV Groß-Umstadt",
    "teamtable": "2202105",
-   "spiele": 9,
+   "spiele": 10,
    "s": 5,
    "u": 2,
-   "n": 2,
-   "tore": "288:267",
-   "diff": "+21",
-   "punkte": "12:6"
+   "n": 3,
+   "tore": "317:300",
+   "diff": "+17",
+   "punkte": "12:8"
   },
   {
    "rang": 5,
    "mannschaft": "HSG Dotzheim/Schierstein",
    "teamtable": "2204548",
-   "spiele": 9,
-   "s": 5,
+   "spiele": 10,
+   "s": 6,
    "u": 0,
    "n": 4,
-   "tore": "264:264",
-   "diff": "0",
-   "punkte": "10:8"
+   "tore": "297:293",
+   "diff": "+4",
+   "punkte": "12:8"
   },
   {
    "rang": 6,
    "mannschaft": "HSG Pohlheim",
    "teamtable": "2204526",
-   "spiele": 9,
+   "spiele": 10,
    "s": 5,
    "u": 0,
-   "n": 4,
-   "tore": "261:286",
-   "diff": "-25",
-   "punkte": "10:8"
+   "n": 5,
+   "tore": "285:313",
+   "diff": "-28",
+   "punkte": "10:10"
   },
   {
    "rang": 7,
-   "mannschaft": "TV Petterweil",
-   "teamtable": "2202108",
-   "spiele": 9,
-   "s": 4,
-   "u": 0,
-   "n": 5,
-   "tore": "274:262",
-   "diff": "+12",
-   "punkte": "8:10"
-  },
-  {
-   "rang": 8,
-   "mannschaft": "TV Hüttenberg II",
-   "teamtable": "2204525",
-   "spiele": 9,
-   "s": 4,
-   "u": 0,
-   "n": 5,
-   "tore": "271:267",
-   "diff": "+4",
-   "punkte": "8:10"
-  },
-  {
-   "rang": 9,
    "mannschaft": "GSV Eintr. Baunatal",
    "teamtable": "2202106",
-   "spiele": 8,
-   "s": 3,
+   "spiele": 9,
+   "s": 4,
    "u": 1,
    "n": 4,
    "tore": "234:231",
    "diff": "+3",
-   "punkte": "7:9"
+   "punkte": "9:9"
+  },
+  {
+   "rang": 8,
+   "mannschaft": "TV Petterweil",
+   "teamtable": "2202108",
+   "spiele": 10,
+   "s": 4,
+   "u": 0,
+   "n": 6,
+   "tore": "300:292",
+   "diff": "+8",
+   "punkte": "8:12"
+  },
+  {
+   "rang": 9,
+   "mannschaft": "TV Hersfeld",
+   "teamtable": "2204547",
+   "spiele": 10,
+   "s": 4,
+   "u": 0,
+   "n": 6,
+   "tore": "284:309",
+   "diff": "-25",
+   "punkte": "8:12"
   },
   {
    "rang": 10,
@@ -127,15 +127,15 @@
   },
   {
    "rang": 11,
-   "mannschaft": "TV Hersfeld",
-   "teamtable": "2204547",
-   "spiele": 9,
+   "mannschaft": "TV Hüttenberg II",
+   "teamtable": "2204525",
+   "spiele": 8,
    "s": 3,
    "u": 0,
-   "n": 6,
-   "tore": "254:283",
-   "diff": "-29",
-   "punkte": "6:12"
+   "n": 5,
+   "tore": "239:238",
+   "diff": "+1",
+   "punkte": "6:10"
   },
   {
    "rang": 12,
@@ -153,13 +153,13 @@
    "rang": 13,
    "mannschaft": "TSV Vellmar",
    "teamtable": "2208375",
-   "spiele": 10,
+   "spiele": 11,
    "s": 2,
    "u": 0,
-   "n": 8,
+   "n": 9,
    "tore": "282:340",
    "diff": "-58",
-   "punkte": "4:16"
+   "punkte": "4:18"
   }
  ],
  "spiele": [
@@ -287,9 +287,11 @@
    "nr": "77",
    "heim": "HSG Pohlheim",
    "gast": "HSG Breckenh./Wallau/Massenh.",
-   "ergebnis": null,
-   "meeting": null,
-   "genehmigt": false
+   "ergebnis": "24:27",
+   "meeting": "8256641",
+   "genehmigt": false,
+   "halbzeit": "10:14",
+   "ort": "Sporthalle Holzheim"
   },
   {
    "tag": "Sa",
@@ -947,146 +949,146 @@
    {
     "name": "Habenicht, Martin",
     "nr": 34,
-    "einsaetze": 9,
-    "tore": 62,
-    "7m_tore": 11,
-    "7m_versuche": 14,
+    "einsaetze": 10,
+    "tore": 67,
+    "7m_tore": 12,
+    "7m_versuche": 16,
     "zeitstrafen": 0,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 6.89
+    "tore_pro_spiel": 6.7
    },
    {
     "name": "Henneberger, Jonas",
     "nr": 4,
-    "einsaetze": 9,
-    "tore": 56,
-    "7m_tore": 21,
-    "7m_versuche": 31,
-    "zeitstrafen": 3,
+    "einsaetze": 10,
+    "tore": 64,
+    "7m_tore": 26,
+    "7m_versuche": 37,
+    "zeitstrafen": 5,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 6.22
+    "tore_pro_spiel": 6.4
    },
    {
     "name": "Koffler, Jonas",
     "nr": 22,
-    "einsaetze": 7,
+    "einsaetze": 8,
     "tore": 44,
     "7m_tore": 0,
     "7m_versuche": 0,
-    "zeitstrafen": 4,
+    "zeitstrafen": 5,
     "gelb": 4,
     "rot": 0,
-    "tore_pro_spiel": 6.29
+    "tore_pro_spiel": 5.5
    },
    {
     "name": "Asam, Maximilian",
     "nr": 31,
-    "einsaetze": 9,
-    "tore": 24,
+    "einsaetze": 10,
+    "tore": 27,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 2.67
+    "tore_pro_spiel": 2.7
    },
    {
     "name": "Pape, Björn",
     "nr": 28,
-    "einsaetze": 7,
-    "tore": 20,
+    "einsaetze": 8,
+    "tore": 22,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 2,
-    "gelb": 0,
+    "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 2.86
+    "tore_pro_spiel": 2.75
    },
    {
     "name": "Wassberg, Florian Lars",
     "nr": 37,
-    "einsaetze": 9,
-    "tore": 20,
+    "einsaetze": 10,
+    "tore": 22,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 2,
     "gelb": 1,
     "rot": 2,
-    "tore_pro_spiel": 2.22
+    "tore_pro_spiel": 2.2
    },
    {
     "name": "Pletz, Stephan",
     "nr": 55,
-    "einsaetze": 9,
-    "tore": 15,
+    "einsaetze": 10,
+    "tore": 19,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 2,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 1.9
+   },
+   {
+    "name": "Rudolf, Jacob",
+    "nr": 44,
+    "einsaetze": 7,
+    "tore": 11,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 1,
-    "rot": 0,
-    "tore_pro_spiel": 1.67
+    "rot": 1,
+    "tore_pro_spiel": 1.57
    },
    {
     "name": "Pfeiffer, Benedikt",
     "nr": 14,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 10,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 2,
     "rot": 0,
-    "tore_pro_spiel": 1.11
-   },
-   {
-    "name": "Rudolf, Jacob",
-    "nr": 44,
-    "einsaetze": 6,
-    "tore": 10,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 1,
-    "gelb": 1,
-    "rot": 1,
-    "tore_pro_spiel": 1.67
-   },
-   {
-    "name": "Ergül, Mika",
-    "nr": 15,
-    "einsaetze": 9,
-    "tore": 5,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.56
+    "tore_pro_spiel": 1.0
    },
    {
     "name": "Köpler, Henry",
     "nr": 2,
-    "einsaetze": 8,
+    "einsaetze": 9,
+    "tore": 6,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 2,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.67
+   },
+   {
+    "name": "Ergül, Mika",
+    "nr": 15,
+    "einsaetze": 10,
     "tore": 5,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.62
+    "tore_pro_spiel": 0.5
    },
    {
     "name": "Stahl, Felix",
     "nr": 32,
-    "einsaetze": 4,
+    "einsaetze": 5,
     "tore": 2,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.5
+    "tore_pro_spiel": 0.4
    },
    {
     "name": "Stagnet, Levi",
@@ -1103,12 +1105,12 @@
    {
     "name": "Burkert, Laurin Aaron",
     "nr": 63,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
-    "gelb": 0,
+    "gelb": 1,
     "rot": 0,
     "tore_pro_spiel": 0.0
    },
@@ -1127,7 +1129,7 @@
    {
     "name": "Gutknecht, Philipp Daniel",
     "nr": 12,
-    "einsaetze": 1,
+    "einsaetze": 2,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -1187,6 +1189,18 @@
     "tore_pro_spiel": 5.88
    },
    {
+    "name": "Neul, Fabian",
+    "nr": 19,
+    "einsaetze": 10,
+    "tore": 43,
+    "7m_tore": 16,
+    "7m_versuche": 19,
+    "zeitstrafen": 2,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 4.3
+   },
+   {
     "name": "Friedl, Leon",
     "nr": 4,
     "einsaetze": 6,
@@ -1199,58 +1213,46 @@
     "tore_pro_spiel": 6.33
    },
    {
-    "name": "Neul, Fabian",
-    "nr": 19,
-    "einsaetze": 9,
-    "tore": 37,
-    "7m_tore": 11,
-    "7m_versuche": 14,
-    "zeitstrafen": 2,
+    "name": "Träger, Christoph",
+    "nr": 70,
+    "einsaetze": 10,
+    "tore": 26,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 3,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 4.11
+    "tore_pro_spiel": 2.6
    },
    {
     "name": "Well, Noah",
     "nr": 31,
-    "einsaetze": 9,
-    "tore": 23,
+    "einsaetze": 10,
+    "tore": 26,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 7,
     "gelb": 2,
     "rot": 0,
-    "tore_pro_spiel": 2.56
+    "tore_pro_spiel": 2.6
    },
    {
     "name": "Martenstein, Jonathan",
     "nr": 21,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 22,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 3,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 2.44
-   },
-   {
-    "name": "Träger, Christoph",
-    "nr": 70,
-    "einsaetze": 9,
-    "tore": 22,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 2,
-    "gelb": 1,
-    "rot": 0,
-    "tore_pro_spiel": 2.44
+    "tore_pro_spiel": 2.2
    },
    {
     "name": "Datz, Florentin",
     "nr": 33,
-    "einsaetze": 9,
-    "tore": 18,
+    "einsaetze": 10,
+    "tore": 20,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 2,
@@ -1261,50 +1263,62 @@
    {
     "name": "Dahlhaus, Simon",
     "nr": 23,
-    "einsaetze": 8,
+    "einsaetze": 9,
     "tore": 13,
     "7m_tore": 0,
     "7m_versuche": 0,
-    "zeitstrafen": 1,
+    "zeitstrafen": 2,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 1.62
+    "tore_pro_spiel": 1.44
    },
    {
     "name": "Dönges, Torben",
     "nr": 3,
-    "einsaetze": 8,
-    "tore": 10,
+    "einsaetze": 9,
+    "tore": 13,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 4,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 1.25
+    "tore_pro_spiel": 1.44
+   },
+   {
+    "name": "Frenko, Leon",
+    "nr": 30,
+    "einsaetze": 8,
+    "tore": 9,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 3,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 1.12
    },
    {
     "name": "Max, Jannik",
     "nr": 77,
-    "einsaetze": 7,
+    "einsaetze": 8,
     "tore": 9,
     "7m_tore": 1,
     "7m_versuche": 1,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 1.29
+    "tore_pro_spiel": 1.12
    },
    {
     "name": "Hantl, Joshua",
     "nr": 17,
-    "einsaetze": 8,
-    "tore": 7,
+    "einsaetze": 9,
+    "tore": 8,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 3,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.88
+    "tore_pro_spiel": 0.89
    },
    {
     "name": "Engel, Tom",
@@ -1319,40 +1333,28 @@
     "tore_pro_spiel": 1.5
    },
    {
-    "name": "Frenko, Leon",
-    "nr": 30,
-    "einsaetze": 7,
-    "tore": 6,
+    "name": "Laudt, Joshua Vincent",
+    "nr": 12,
+    "einsaetze": 10,
+    "tore": 3,
     "7m_tore": 0,
     "7m_versuche": 0,
-    "zeitstrafen": 3,
-    "gelb": 1,
+    "zeitstrafen": 0,
+    "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.86
+    "tore_pro_spiel": 0.3
    },
    {
     "name": "Essen, Alexander",
     "nr": 29,
-    "einsaetze": 4,
+    "einsaetze": 5,
     "tore": 1,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.25
-   },
-   {
-    "name": "Laudt, Joshua Vincent",
-    "nr": 12,
-    "einsaetze": 9,
-    "tore": 1,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.11
+    "tore_pro_spiel": 0.2
    },
    {
     "name": "Schlegel, Jannik",
@@ -1393,7 +1395,7 @@
    {
     "name": "Kraus, Benjamin",
     "nr": 6,
-    "einsaetze": 3,
+    "einsaetze": 4,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -1405,7 +1407,7 @@
    {
     "name": "Lex, Stefan",
     "nr": 13,
-    "einsaetze": 1,
+    "einsaetze": 2,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -1425,56 +1427,80 @@
     "gelb": 0,
     "rot": 0,
     "tore_pro_spiel": 0.0
+   },
+   {
+    "name": "Ott, Patrick",
+    "nr": 1,
+    "einsaetze": 1,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
    }
   ],
   "TV Hersfeld": [
    {
     "name": "Reinhardt, Lasse",
     "nr": 34,
-    "einsaetze": 9,
-    "tore": 51,
+    "einsaetze": 10,
+    "tore": 56,
     "7m_tore": 0,
     "7m_versuche": 1,
-    "zeitstrafen": 4,
+    "zeitstrafen": 5,
     "gelb": 4,
     "rot": 0,
-    "tore_pro_spiel": 5.67
+    "tore_pro_spiel": 5.6
    },
    {
     "name": "Ley, Julian",
     "nr": 15,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 43,
     "7m_tore": 1,
     "7m_versuche": 3,
-    "zeitstrafen": 3,
+    "zeitstrafen": 5,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 4.78
+    "tore_pro_spiel": 4.3
    },
    {
     "name": "Reinhardt, Fynn",
     "nr": 33,
-    "einsaetze": 9,
-    "tore": 34,
+    "einsaetze": 10,
+    "tore": 39,
     "7m_tore": 0,
     "7m_versuche": 1,
     "zeitstrafen": 4,
     "gelb": 5,
     "rot": 0,
-    "tore_pro_spiel": 3.78
+    "tore_pro_spiel": 3.9
    },
    {
     "name": "Rehberg, Felix",
     "nr": 5,
-    "einsaetze": 8,
-    "tore": 28,
+    "einsaetze": 9,
+    "tore": 33,
     "7m_tore": 0,
     "7m_versuche": 0,
-    "zeitstrafen": 0,
+    "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 3.5
+    "tore_pro_spiel": 3.67
+   },
+   {
+    "name": "Lüder genannt Lühr, Jonas",
+    "nr": 14,
+    "einsaetze": 8,
+    "tore": 27,
+    "7m_tore": 13,
+    "7m_versuche": 16,
+    "zeitstrafen": 6,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 3.38
    },
    {
     "name": "Bachus, Jannik",
@@ -1489,76 +1515,64 @@
     "tore_pro_spiel": 2.67
    },
    {
-    "name": "Lüder genannt Lühr, Jonas",
-    "nr": 14,
-    "einsaetze": 7,
-    "tore": 23,
-    "7m_tore": 11,
-    "7m_versuche": 14,
-    "zeitstrafen": 5,
-    "gelb": 1,
-    "rot": 0,
-    "tore_pro_spiel": 3.29
-   },
-   {
     "name": "Wiegel, Sven",
     "nr": 25,
-    "einsaetze": 8,
-    "tore": 18,
+    "einsaetze": 9,
+    "tore": 21,
     "7m_tore": 3,
     "7m_versuche": 5,
     "zeitstrafen": 1,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 2.25
+    "tore_pro_spiel": 2.33
    },
    {
     "name": "Hüter, Noah",
     "nr": 22,
-    "einsaetze": 9,
-    "tore": 12,
+    "einsaetze": 10,
+    "tore": 15,
     "7m_tore": 0,
     "7m_versuche": 0,
-    "zeitstrafen": 8,
+    "zeitstrafen": 9,
     "gelb": 3,
     "rot": 1,
-    "tore_pro_spiel": 1.33
+    "tore_pro_spiel": 1.5
    },
    {
     "name": "Sauerbier, Theo",
     "nr": 2,
-    "einsaetze": 8,
-    "tore": 10,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 2,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 1.25
-   },
-   {
-    "name": "Hasselbach, Julius Max",
-    "nr": 7,
-    "einsaetze": 6,
-    "tore": 6,
+    "einsaetze": 9,
+    "tore": 15,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 2,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 1.0
+    "tore_pro_spiel": 1.67
+   },
+   {
+    "name": "Hasselbach, Julius Max",
+    "nr": 7,
+    "einsaetze": 7,
+    "tore": 6,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 3,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 0.86
    },
    {
     "name": "Becker, Kay",
     "nr": 23,
-    "einsaetze": 3,
+    "einsaetze": 4,
     "tore": 2,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.67
+    "tore_pro_spiel": 0.5
    },
    {
     "name": "Dellmuth, Daniel",
@@ -1575,24 +1589,24 @@
    {
     "name": "Thole, Julian",
     "nr": 76,
-    "einsaetze": 7,
+    "einsaetze": 8,
     "tore": 1,
     "7m_tore": 0,
     "7m_versuche": 1,
-    "zeitstrafen": 1,
+    "zeitstrafen": 2,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.14
+    "tore_pro_spiel": 0.12
    },
    {
     "name": "Berz, Jan-Uwe",
     "nr": 10,
-    "einsaetze": 1,
+    "einsaetze": 2,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
-    "gelb": 0,
+    "gelb": 1,
     "rot": 0,
     "tore_pro_spiel": 0.0
    },
@@ -1623,7 +1637,7 @@
    {
     "name": "Kümmel, Robin",
     "nr": 35,
-    "einsaetze": 7,
+    "einsaetze": 8,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -1635,7 +1649,7 @@
    {
     "name": "Kürten, Niklas",
     "nr": 24,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -1659,7 +1673,7 @@
    {
     "name": "Voß, Yannik",
     "nr": 16,
-    "einsaetze": 8,
+    "einsaetze": 9,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -1915,62 +1929,62 @@
    {
     "name": "Kummerer, Lukas",
     "nr": 23,
-    "einsaetze": 9,
-    "tore": 59,
-    "7m_tore": 18,
-    "7m_versuche": 21,
+    "einsaetze": 10,
+    "tore": 67,
+    "7m_tore": 20,
+    "7m_versuche": 24,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 6.56
+    "tore_pro_spiel": 6.7
+   },
+   {
+    "name": "Lunnebach, Julius",
+    "nr": 31,
+    "einsaetze": 10,
+    "tore": 37,
+    "7m_tore": 3,
+    "7m_versuche": 6,
+    "zeitstrafen": 2,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 3.7
+   },
+   {
+    "name": "Vormbrock, Simon",
+    "nr": 11,
+    "einsaetze": 10,
+    "tore": 36,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 8,
+    "gelb": 2,
+    "rot": 0,
+    "tore_pro_spiel": 3.6
    },
    {
     "name": "Göttert, Jannik",
     "nr": 10,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 35,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 3.89
-   },
-   {
-    "name": "Vormbrock, Simon",
-    "nr": 11,
-    "einsaetze": 9,
-    "tore": 32,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 7,
-    "gelb": 2,
-    "rot": 0,
-    "tore_pro_spiel": 3.56
-   },
-   {
-    "name": "Lunnebach, Julius",
-    "nr": 31,
-    "einsaetze": 9,
-    "tore": 31,
-    "7m_tore": 3,
-    "7m_versuche": 6,
-    "zeitstrafen": 2,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 3.44
+    "tore_pro_spiel": 3.5
    },
    {
     "name": "Herbertz, Tim-Levi",
     "nr": 34,
-    "einsaetze": 9,
-    "tore": 21,
+    "einsaetze": 10,
+    "tore": 22,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 2.33
+    "tore_pro_spiel": 2.2
    },
    {
     "name": "Bürkle, Nick",
@@ -1987,14 +2001,14 @@
    {
     "name": "Crecelius, Lukas",
     "nr": 6,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 11,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 1.22
+    "tore_pro_spiel": 1.1
    },
    {
     "name": "Gottron, Henry",
@@ -2011,8 +2025,8 @@
    {
     "name": "Obergfell, Malte",
     "nr": 17,
-    "einsaetze": 9,
-    "tore": 9,
+    "einsaetze": 10,
+    "tore": 10,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 2,
@@ -2023,14 +2037,14 @@
    {
     "name": "Lange, Jonas",
     "nr": 41,
-    "einsaetze": 9,
-    "tore": 8,
+    "einsaetze": 10,
+    "tore": 9,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 2,
     "rot": 1,
-    "tore_pro_spiel": 0.89
+    "tore_pro_spiel": 0.9
    },
    {
     "name": "Beer, Lennard",
@@ -2045,6 +2059,18 @@
     "tore_pro_spiel": 1.17
    },
    {
+    "name": "Kiedrowicz, Jakob",
+    "nr": 25,
+    "einsaetze": 5,
+    "tore": 5,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 2,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 1.0
+   },
+   {
     "name": "Krawczak, Dominik",
     "nr": 71,
     "einsaetze": 5,
@@ -2057,16 +2083,16 @@
     "tore_pro_spiel": 0.8
    },
    {
-    "name": "Kiedrowicz, Jakob",
-    "nr": 25,
-    "einsaetze": 4,
+    "name": "Lorenz, Lucas",
+    "nr": 18,
+    "einsaetze": 3,
     "tore": 3,
     "7m_tore": 0,
     "7m_versuche": 0,
-    "zeitstrafen": 0,
+    "zeitstrafen": 2,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.75
+    "tore_pro_spiel": 1.0
    },
    {
     "name": "Krestan, Benjamin",
@@ -2081,28 +2107,28 @@
     "tore_pro_spiel": 2.0
    },
    {
-    "name": "Lorenz, Lucas",
-    "nr": 18,
-    "einsaetze": 2,
-    "tore": 1,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 2,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.5
-   },
-   {
     "name": "Sinnecker, Yannick",
     "nr": 95,
-    "einsaetze": 2,
+    "einsaetze": 3,
+    "tore": 2,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.67
+   },
+   {
+    "name": "Thyssen, Laurens",
+    "nr": 14,
+    "einsaetze": 1,
     "tore": 1,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.5
+    "tore_pro_spiel": 1.0
    },
    {
     "name": "Grosbach, Ben Henrik",
@@ -2119,7 +2145,7 @@
    {
     "name": "Mester, Joshua",
     "nr": 21,
-    "einsaetze": 4,
+    "einsaetze": 5,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -2131,7 +2157,7 @@
    {
     "name": "Quandt, Dennis",
     "nr": 24,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -2155,7 +2181,7 @@
    {
     "name": "Schermuly, Sebastian",
     "nr": 20,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -2169,62 +2195,62 @@
    {
     "name": "Schmidtmann, Leander",
     "nr": 19,
-    "einsaetze": 9,
-    "tore": 46,
+    "einsaetze": 10,
+    "tore": 55,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 5.11
+    "tore_pro_spiel": 5.5
    },
    {
     "name": "Nitzke, Marven",
     "nr": 63,
-    "einsaetze": 9,
-    "tore": 38,
+    "einsaetze": 10,
+    "tore": 43,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 7,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 4.22
+    "tore_pro_spiel": 4.3
    },
    {
     "name": "Teuner, Marc",
     "nr": 43,
-    "einsaetze": 9,
-    "tore": 34,
+    "einsaetze": 10,
+    "tore": 39,
     "7m_tore": 12,
     "7m_versuche": 19,
     "zeitstrafen": 1,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 3.78
+    "tore_pro_spiel": 3.9
    },
    {
     "name": "Klein, Arne Jonas",
     "nr": 10,
-    "einsaetze": 7,
-    "tore": 28,
+    "einsaetze": 8,
+    "tore": 33,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 2,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 4.0
+    "tore_pro_spiel": 4.12
    },
    {
     "name": "Klein, Björn Niklas",
     "nr": 3,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 26,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 3,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 2.89
+    "tore_pro_spiel": 2.6
    },
    {
     "name": "Lipp, Florian",
@@ -2241,50 +2267,50 @@
    {
     "name": "Blumenthal, Paul",
     "nr": 5,
-    "einsaetze": 9,
-    "tore": 19,
+    "einsaetze": 10,
+    "tore": 22,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 6,
     "gelb": 1,
     "rot": 1,
-    "tore_pro_spiel": 2.11
+    "tore_pro_spiel": 2.2
    },
    {
     "name": "Kletsch, Dustin",
     "nr": 9,
-    "einsaetze": 9,
-    "tore": 19,
+    "einsaetze": 10,
+    "tore": 21,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 2.11
+    "tore_pro_spiel": 2.1
+   },
+   {
+    "name": "Funk, Tristan",
+    "nr": 34,
+    "einsaetze": 10,
+    "tore": 15,
+    "7m_tore": 1,
+    "7m_versuche": 2,
+    "zeitstrafen": 3,
+    "gelb": 1,
+    "rot": 1,
+    "tore_pro_spiel": 1.5
    },
    {
     "name": "Kunadt, David",
     "nr": 17,
-    "einsaetze": 9,
-    "tore": 13,
+    "einsaetze": 10,
+    "tore": 14,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 4,
     "rot": 0,
-    "tore_pro_spiel": 1.44
-   },
-   {
-    "name": "Funk, Tristan",
-    "nr": 34,
-    "einsaetze": 9,
-    "tore": 12,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 3,
-    "gelb": 1,
-    "rot": 1,
-    "tore_pro_spiel": 1.33
+    "tore_pro_spiel": 1.4
    },
    {
     "name": "Denard, John",
@@ -2301,19 +2327,19 @@
    {
     "name": "Tomm, Fabian",
     "nr": 33,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 1,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 0.11
+    "tore_pro_spiel": 0.1
    },
    {
     "name": "Bonin, Paul",
     "nr": 92,
-    "einsaetze": 5,
+    "einsaetze": 6,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -2337,7 +2363,7 @@
    {
     "name": "Muchlinin, Nikita",
     "nr": 8,
-    "einsaetze": 6,
+    "einsaetze": 7,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -2375,146 +2401,146 @@
    {
     "name": "Braun, Luca",
     "nr": 9,
-    "einsaetze": 9,
-    "tore": 78,
-    "7m_tore": 24,
-    "7m_versuche": 32,
+    "einsaetze": 10,
+    "tore": 82,
+    "7m_tore": 25,
+    "7m_versuche": 34,
     "zeitstrafen": 1,
     "gelb": 1,
     "rot": 1,
-    "tore_pro_spiel": 8.67
+    "tore_pro_spiel": 8.2
    },
    {
     "name": "Schmitt, Lukas",
     "nr": 26,
-    "einsaetze": 9,
-    "tore": 53,
+    "einsaetze": 10,
+    "tore": 55,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 3,
     "gelb": 3,
     "rot": 0,
-    "tore_pro_spiel": 5.89
+    "tore_pro_spiel": 5.5
    },
    {
     "name": "Acic, David",
     "nr": 8,
-    "einsaetze": 9,
-    "tore": 27,
+    "einsaetze": 10,
+    "tore": 29,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 3,
-    "gelb": 0,
+    "gelb": 1,
     "rot": 0,
-    "tore_pro_spiel": 3.0
+    "tore_pro_spiel": 2.9
    },
    {
     "name": "Funck, Rico",
     "nr": 17,
-    "einsaetze": 9,
-    "tore": 25,
+    "einsaetze": 10,
+    "tore": 27,
     "7m_tore": 0,
     "7m_versuche": 1,
     "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 2.78
-   },
-   {
-    "name": "Holschuh, Moritz",
-    "nr": 14,
-    "einsaetze": 9,
-    "tore": 23,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 2,
-    "gelb": 1,
-    "rot": 0,
-    "tore_pro_spiel": 2.56
+    "tore_pro_spiel": 2.7
    },
    {
     "name": "Schevardo, Lorenz",
     "nr": 62,
-    "einsaetze": 5,
-    "tore": 22,
+    "einsaetze": 6,
+    "tore": 27,
     "7m_tore": 7,
     "7m_versuche": 9,
     "zeitstrafen": 4,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 4.4
+    "tore_pro_spiel": 4.5
+   },
+   {
+    "name": "Holschuh, Moritz",
+    "nr": 14,
+    "einsaetze": 10,
+    "tore": 25,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 2,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 2.5
    },
    {
     "name": "Müller, Niklas",
     "nr": 33,
-    "einsaetze": 8,
+    "einsaetze": 9,
     "tore": 20,
     "7m_tore": 3,
     "7m_versuche": 3,
     "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 2.5
+    "tore_pro_spiel": 2.22
    },
    {
     "name": "Müller, Matti",
     "nr": 10,
-    "einsaetze": 8,
-    "tore": 13,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 1,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 1.62
-   },
-   {
-    "name": "Iserinc, Can",
-    "nr": 34,
     "einsaetze": 9,
-    "tore": 10,
+    "tore": 19,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 1.11
+    "tore_pro_spiel": 2.11
    },
    {
     "name": "Becejac, Nikola",
     "nr": 24,
-    "einsaetze": 9,
-    "tore": 8,
+    "einsaetze": 10,
+    "tore": 11,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 1,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.89
+    "tore_pro_spiel": 1.1
+   },
+   {
+    "name": "Iserinc, Can",
+    "nr": 34,
+    "einsaetze": 10,
+    "tore": 11,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 1,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 1.1
    },
    {
     "name": "Langner, Colin",
-    "nr": 97,
-    "einsaetze": 3,
-    "tore": 5,
+    "nr": 2,
+    "einsaetze": 4,
+    "tore": 7,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 1.67
+    "tore_pro_spiel": 1.75
    },
    {
     "name": "Braun, Maximilian",
     "nr": 98,
-    "einsaetze": 9,
+    "einsaetze": 10,
     "tore": 2,
     "7m_tore": 0,
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 0,
     "rot": 0,
-    "tore_pro_spiel": 0.22
+    "tore_pro_spiel": 0.2
    },
    {
     "name": "Dries, Tom Lukas",
@@ -2543,7 +2569,7 @@
    {
     "name": "Keller, Philipp",
     "nr": 92,
-    "einsaetze": 8,
+    "einsaetze": 9,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -2561,6 +2587,18 @@
     "7m_versuche": 0,
     "zeitstrafen": 0,
     "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
+   },
+   {
+    "name": "Schliebs, Jonas",
+    "nr": 1,
+    "einsaetze": 1,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
     "rot": 0,
     "tore_pro_spiel": 0.0
    },
@@ -3037,236 +3075,6 @@
     "tore_pro_spiel": 0.0
    }
   ],
-  "TSV Vellmar": [
-   {
-    "name": "Nácher Selma, Arturo",
-    "nr": 31,
-    "einsaetze": 9,
-    "tore": 58,
-    "7m_tore": 18,
-    "7m_versuche": 27,
-    "zeitstrafen": 1,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 6.44
-   },
-   {
-    "name": "Drönner, Frederik",
-    "nr": 77,
-    "einsaetze": 9,
-    "tore": 54,
-    "7m_tore": 1,
-    "7m_versuche": 1,
-    "zeitstrafen": 1,
-    "gelb": 2,
-    "rot": 0,
-    "tore_pro_spiel": 6.0
-   },
-   {
-    "name": "Reichmann, Tobias",
-    "nr": 9,
-    "einsaetze": 6,
-    "tore": 35,
-    "7m_tore": 13,
-    "7m_versuche": 15,
-    "zeitstrafen": 4,
-    "gelb": 1,
-    "rot": 0,
-    "tore_pro_spiel": 5.83
-   },
-   {
-    "name": "Perez Fernandez, Andreu",
-    "nr": 13,
-    "einsaetze": 10,
-    "tore": 33,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 9,
-    "gelb": 5,
-    "rot": 2,
-    "tore_pro_spiel": 3.3
-   },
-   {
-    "name": "Koch, Jonas",
-    "nr": 25,
-    "einsaetze": 10,
-    "tore": 23,
-    "7m_tore": 1,
-    "7m_versuche": 1,
-    "zeitstrafen": 5,
-    "gelb": 4,
-    "rot": 0,
-    "tore_pro_spiel": 2.3
-   },
-   {
-    "name": "Badenheuer, Louis",
-    "nr": 24,
-    "einsaetze": 10,
-    "tore": 21,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 3,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 2.1
-   },
-   {
-    "name": "Adam, Simon",
-    "nr": 22,
-    "einsaetze": 9,
-    "tore": 15,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 5,
-    "gelb": 2,
-    "rot": 1,
-    "tore_pro_spiel": 1.67
-   },
-   {
-    "name": "Range, Tim",
-    "nr": 14,
-    "einsaetze": 10,
-    "tore": 14,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 1.4
-   },
-   {
-    "name": "Bergmann, Tim-Henrik",
-    "nr": 11,
-    "einsaetze": 10,
-    "tore": 7,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 1,
-    "rot": 0,
-    "tore_pro_spiel": 0.7
-   },
-   {
-    "name": "Eberhardt, Noah",
-    "nr": 2,
-    "einsaetze": 8,
-    "tore": 7,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 1,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.88
-   },
-   {
-    "name": "Manojlovic, Bojan",
-    "nr": 41,
-    "einsaetze": 8,
-    "tore": 7,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.88
-   },
-   {
-    "name": "Schopf, Mathis",
-    "nr": 21,
-    "einsaetze": 10,
-    "tore": 7,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 8,
-    "gelb": 0,
-    "rot": 2,
-    "tore_pro_spiel": 0.7
-   },
-   {
-    "name": "Linke, Jan Philipp",
-    "nr": 65,
-    "einsaetze": 5,
-    "tore": 1,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.2
-   },
-   {
-    "name": "Denn, Alexander",
-    "nr": 20,
-    "einsaetze": 4,
-    "tore": 0,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.0
-   },
-   {
-    "name": "Gumula, Christian",
-    "nr": 12,
-    "einsaetze": 10,
-    "tore": 0,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 1,
-    "rot": 0,
-    "tore_pro_spiel": 0.0
-   },
-   {
-    "name": "Müller, Christoph",
-    "nr": 7,
-    "einsaetze": 2,
-    "tore": 0,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.0
-   },
-   {
-    "name": "Scholler, Tom",
-    "nr": 49,
-    "einsaetze": 10,
-    "tore": 0,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.0
-   },
-   {
-    "name": "Seelig, Jashenpreet",
-    "nr": 15,
-    "einsaetze": 1,
-    "tore": 0,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.0
-   },
-   {
-    "name": "Willrich, Niklas",
-    "nr": 52,
-    "einsaetze": 3,
-    "tore": 0,
-    "7m_tore": 0,
-    "7m_versuche": 0,
-    "zeitstrafen": 0,
-    "gelb": 0,
-    "rot": 0,
-    "tore_pro_spiel": 0.0
-   }
-  ],
   "GSV Eintr. Baunatal": [
    {
     "name": "Meyners, Luke",
@@ -3488,6 +3296,236 @@
     "name": "Tsymbaliuk, Oleksii",
     "nr": 6,
     "einsaetze": 2,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
+   }
+  ],
+  "TSV Vellmar": [
+   {
+    "name": "Nácher Selma, Arturo",
+    "nr": 31,
+    "einsaetze": 9,
+    "tore": 58,
+    "7m_tore": 18,
+    "7m_versuche": 27,
+    "zeitstrafen": 1,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 6.44
+   },
+   {
+    "name": "Drönner, Frederik",
+    "nr": 77,
+    "einsaetze": 9,
+    "tore": 54,
+    "7m_tore": 1,
+    "7m_versuche": 1,
+    "zeitstrafen": 1,
+    "gelb": 2,
+    "rot": 0,
+    "tore_pro_spiel": 6.0
+   },
+   {
+    "name": "Reichmann, Tobias",
+    "nr": 9,
+    "einsaetze": 6,
+    "tore": 35,
+    "7m_tore": 13,
+    "7m_versuche": 15,
+    "zeitstrafen": 4,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 5.83
+   },
+   {
+    "name": "Perez Fernandez, Andreu",
+    "nr": 13,
+    "einsaetze": 10,
+    "tore": 33,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 9,
+    "gelb": 5,
+    "rot": 2,
+    "tore_pro_spiel": 3.3
+   },
+   {
+    "name": "Koch, Jonas",
+    "nr": 25,
+    "einsaetze": 10,
+    "tore": 23,
+    "7m_tore": 1,
+    "7m_versuche": 1,
+    "zeitstrafen": 5,
+    "gelb": 4,
+    "rot": 0,
+    "tore_pro_spiel": 2.3
+   },
+   {
+    "name": "Badenheuer, Louis",
+    "nr": 24,
+    "einsaetze": 10,
+    "tore": 21,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 3,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 2.1
+   },
+   {
+    "name": "Adam, Simon",
+    "nr": 22,
+    "einsaetze": 9,
+    "tore": 15,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 5,
+    "gelb": 2,
+    "rot": 1,
+    "tore_pro_spiel": 1.67
+   },
+   {
+    "name": "Range, Tim",
+    "nr": 14,
+    "einsaetze": 10,
+    "tore": 14,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 1.4
+   },
+   {
+    "name": "Bergmann, Tim-Henrik",
+    "nr": 11,
+    "einsaetze": 10,
+    "tore": 7,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 0.7
+   },
+   {
+    "name": "Eberhardt, Noah",
+    "nr": 2,
+    "einsaetze": 8,
+    "tore": 7,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 1,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.88
+   },
+   {
+    "name": "Manojlovic, Bojan",
+    "nr": 41,
+    "einsaetze": 8,
+    "tore": 7,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.88
+   },
+   {
+    "name": "Schopf, Mathis",
+    "nr": 21,
+    "einsaetze": 10,
+    "tore": 7,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 8,
+    "gelb": 0,
+    "rot": 2,
+    "tore_pro_spiel": 0.7
+   },
+   {
+    "name": "Linke, Jan Philipp",
+    "nr": 65,
+    "einsaetze": 5,
+    "tore": 1,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.2
+   },
+   {
+    "name": "Denn, Alexander",
+    "nr": 20,
+    "einsaetze": 4,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
+   },
+   {
+    "name": "Gumula, Christian",
+    "nr": 12,
+    "einsaetze": 10,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 1,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
+   },
+   {
+    "name": "Müller, Christoph",
+    "nr": 7,
+    "einsaetze": 2,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
+   },
+   {
+    "name": "Scholler, Tom",
+    "nr": 49,
+    "einsaetze": 10,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
+   },
+   {
+    "name": "Seelig, Jashenpreet",
+    "nr": 15,
+    "einsaetze": 1,
+    "tore": 0,
+    "7m_tore": 0,
+    "7m_versuche": 0,
+    "zeitstrafen": 0,
+    "gelb": 0,
+    "rot": 0,
+    "tore_pro_spiel": 0.0
+   },
+   {
+    "name": "Willrich, Niklas",
+    "nr": 52,
+    "einsaetze": 3,
     "tore": 0,
     "7m_tore": 0,
     "7m_versuche": 0,
@@ -11085,6 +11123,753 @@
    "ergebnis": "35:24",
    "halbzeit": "15:14",
    "ort": "Sporthalle Petterweil"
+  },
+  "8256641": {
+   "meeting": "8256641",
+   "teams": [
+    {
+     "name": "HSG Pohlheim",
+     "spieler": [
+      {
+       "nr": 1,
+       "name": "Ott, Patrick",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 3,
+       "name": "Dönges, Torben",
+       "tore": 3,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 6,
+       "name": "Kraus, Benjamin",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 12,
+       "name": "Laudt, Joshua Vincent",
+       "tore": 2,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 13,
+       "name": "Lex, Stefan",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 17,
+       "name": "Hantl, Joshua",
+       "tore": 1,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 19,
+       "name": "Neul, Fabian",
+       "tore": 6,
+       "7m_tore": 5,
+       "7m_versuche": 5,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 21,
+       "name": "Martenstein, Jonathan",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 23,
+       "name": "Dahlhaus, Simon",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 1,
+       "rot": 0
+      },
+      {
+       "nr": 29,
+       "name": "Essen, Alexander",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 30,
+       "name": "Frenko, Leon",
+       "tore": 3,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 31,
+       "name": "Well, Noah",
+       "tore": 3,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 33,
+       "name": "Datz, Florentin",
+       "tore": 2,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 70,
+       "name": "Träger, Christoph",
+       "tore": 4,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 1,
+       "rot": 0
+      },
+      {
+       "nr": 77,
+       "name": "Max, Jannik",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      }
+     ]
+    },
+    {
+     "name": "HSG Breckenh./Wallau/Massenh.",
+     "spieler": [
+      {
+       "nr": 6,
+       "name": "Crecelius, Lukas",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 10,
+       "name": "Göttert, Jannik",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 11,
+       "name": "Vormbrock, Simon",
+       "tore": 4,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 1,
+       "rot": 0
+      },
+      {
+       "nr": 14,
+       "name": "Thyssen, Laurens",
+       "tore": 1,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 17,
+       "name": "Obergfell, Malte",
+       "tore": 1,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 18,
+       "name": "Lorenz, Lucas",
+       "tore": 2,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 20,
+       "name": "Schermuly, Sebastian",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 21,
+       "name": "Mester, Joshua",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 23,
+       "name": "Kummerer, Lukas",
+       "tore": 8,
+       "7m_tore": 2,
+       "7m_versuche": 3,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 24,
+       "name": "Quandt, Dennis",
+       "tore": 0,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 25,
+       "name": "Kiedrowicz, Jakob",
+       "tore": 2,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 2,
+       "rot": 0
+      },
+      {
+       "nr": 31,
+       "name": "Lunnebach, Julius",
+       "tore": 6,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 34,
+       "name": "Herbertz, Tim-Levi",
+       "tore": 1,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 41,
+       "name": "Lange, Jonas",
+       "tore": 1,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      },
+      {
+       "nr": 95,
+       "name": "Sinnecker, Yannick",
+       "tore": 1,
+       "7m_tore": 0,
+       "7m_versuche": 0,
+       "gelb": 0,
+       "zeitstrafen": 0,
+       "rot": 0
+      }
+     ]
+    }
+   ],
+   "verlauf": [
+    {
+     "seite": "Gast",
+     "zeit": "01:51",
+     "stand": "0:1",
+     "ereignis": "Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "02:31",
+     "stand": "1:1",
+     "ereignis": "7m mit Tor",
+     "person": "19 Neul, Fabian"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "05:28",
+     "stand": "1:2",
+     "ereignis": "Tor",
+     "person": "41 Lange, Jonas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "05:52",
+     "stand": "2:2",
+     "ereignis": "7m mit Tor",
+     "person": "19 Neul, Fabian"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "06:31",
+     "stand": "2:3",
+     "ereignis": "Tor",
+     "person": "34 Herbertz, Tim-Levi"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "09:29",
+     "stand": "2:4",
+     "ereignis": "7m mit Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "11:38",
+     "stand": "3:4",
+     "ereignis": "Tor",
+     "person": "19 Neul, Fabian"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "12:57",
+     "stand": "3:5",
+     "ereignis": "Tor",
+     "person": "11 Vormbrock, Simon"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "13:28",
+     "stand": "4:5",
+     "ereignis": "Tor",
+     "person": "31 Well, Noah"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "14:31",
+     "stand": "4:6",
+     "ereignis": "Tor",
+     "person": "18 Lorenz, Lucas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "15:07",
+     "stand": "5:6",
+     "ereignis": "Tor",
+     "person": "30 Frenko, Leon"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "19:04",
+     "stand": "6:6",
+     "ereignis": "Tor",
+     "person": "30 Frenko, Leon"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "19:04",
+     "stand": "",
+     "ereignis": "2 Minuten",
+     "person": "25 Kiedrowicz, Jakob"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "19:33",
+     "stand": "6:7",
+     "ereignis": "Tor",
+     "person": "11 Vormbrock, Simon"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "19:59",
+     "stand": "7:7",
+     "ereignis": "Tor",
+     "person": "30 Frenko, Leon"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "21:44",
+     "stand": "8:7",
+     "ereignis": "Tor",
+     "person": "70 Träger, Christoph"
+    },
+    {
+     "seite": "",
+     "zeit": "21:56",
+     "stand": "",
+     "ereignis": "Auszeit Gast",
+     "person": ""
+    },
+    {
+     "seite": "Gast",
+     "zeit": "22:39",
+     "stand": "8:8",
+     "ereignis": "Tor",
+     "person": "31 Lunnebach, Julius"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "23:43",
+     "stand": "8:9",
+     "ereignis": "Tor",
+     "person": "31 Lunnebach, Julius"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "23:43",
+     "stand": "",
+     "ereignis": "2 Minuten",
+     "person": "23 Dahlhaus, Simon"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "25:03",
+     "stand": "8:10",
+     "ereignis": "Tor",
+     "person": "11 Vormbrock, Simon"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "25:56",
+     "stand": "9:10",
+     "ereignis": "Tor",
+     "person": "70 Träger, Christoph"
+    },
+    {
+     "seite": "",
+     "zeit": "26:56",
+     "stand": "",
+     "ereignis": "Auszeit Heim",
+     "person": ""
+    },
+    {
+     "seite": "Gast",
+     "zeit": "27:19",
+     "stand": "9:11",
+     "ereignis": "Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "28:13",
+     "stand": "9:12",
+     "ereignis": "Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "29:07",
+     "stand": "9:13",
+     "ereignis": "Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "29:45",
+     "stand": "10:13",
+     "ereignis": "Tor",
+     "person": "3 Dönges, Torben"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "30:00",
+     "stand": "10:14",
+     "ereignis": "7m mit Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "34:08",
+     "stand": "10:15",
+     "ereignis": "Tor",
+     "person": "25 Kiedrowicz, Jakob"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "34:53",
+     "stand": "10:16",
+     "ereignis": "Tor",
+     "person": "31 Lunnebach, Julius"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "35:37",
+     "stand": "11:16",
+     "ereignis": "7m mit Tor",
+     "person": "19 Neul, Fabian"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "36:36",
+     "stand": "12:16",
+     "ereignis": "Tor",
+     "person": "12 Laudt, Joshua Vincent"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "37:52",
+     "stand": "12:17",
+     "ereignis": "Tor",
+     "person": "31 Lunnebach, Julius"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "38:02",
+     "stand": "13:17",
+     "ereignis": "Tor",
+     "person": "33 Datz, Florentin"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "38:55",
+     "stand": "13:18",
+     "ereignis": "Tor",
+     "person": "95 Sinnecker, Yannick"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "39:21",
+     "stand": "14:18",
+     "ereignis": "Tor",
+     "person": "12 Laudt, Joshua Vincent"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "41:28",
+     "stand": "14:19",
+     "ereignis": "Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "43:06",
+     "stand": "15:19",
+     "ereignis": "Tor",
+     "person": "31 Well, Noah"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "44:18",
+     "stand": "16:19",
+     "ereignis": "7m mit Tor",
+     "person": "19 Neul, Fabian"
+    },
+    {
+     "seite": "",
+     "zeit": "44:36",
+     "stand": "",
+     "ereignis": "Auszeit Gast",
+     "person": ""
+    },
+    {
+     "seite": "Gast",
+     "zeit": "45:19",
+     "stand": "16:20",
+     "ereignis": "Tor",
+     "person": "31 Lunnebach, Julius"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "46:17",
+     "stand": "16:21",
+     "ereignis": "Tor",
+     "person": "31 Lunnebach, Julius"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "48:19",
+     "stand": "17:21",
+     "ereignis": "Tor",
+     "person": "70 Träger, Christoph"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "49:14",
+     "stand": "17:22",
+     "ereignis": "Tor",
+     "person": "18 Lorenz, Lucas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "49:14",
+     "stand": "",
+     "ereignis": "2 Minuten",
+     "person": "70 Träger, Christoph"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "50:47",
+     "stand": "17:23",
+     "ereignis": "Tor",
+     "person": "11 Vormbrock, Simon"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "51:20",
+     "stand": "18:23",
+     "ereignis": "Tor",
+     "person": "33 Datz, Florentin"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "51:20",
+     "stand": "",
+     "ereignis": "2 Minuten",
+     "person": "11 Vormbrock, Simon"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "51:45",
+     "stand": "18:24",
+     "ereignis": "Tor",
+     "person": "25 Kiedrowicz, Jakob"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "52:08",
+     "stand": "19:24",
+     "ereignis": "Tor",
+     "person": "17 Hantl, Joshua"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "52:55",
+     "stand": "19:24",
+     "ereignis": "7m ohne Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "53:18",
+     "stand": "",
+     "ereignis": "2 Minuten",
+     "person": "25 Kiedrowicz, Jakob"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "53:30",
+     "stand": "20:24",
+     "ereignis": "Tor",
+     "person": "3 Dönges, Torben"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "53:50",
+     "stand": "20:25",
+     "ereignis": "Tor",
+     "person": "23 Kummerer, Lukas"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "54:59",
+     "stand": "21:25",
+     "ereignis": "Tor",
+     "person": "31 Well, Noah"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "56:48",
+     "stand": "21:26",
+     "ereignis": "Tor",
+     "person": "17 Obergfell, Malte"
+    },
+    {
+     "seite": "",
+     "zeit": "57:10",
+     "stand": "",
+     "ereignis": "Auszeit Heim",
+     "person": ""
+    },
+    {
+     "seite": "Heim",
+     "zeit": "57:49",
+     "stand": "22:26",
+     "ereignis": "Tor",
+     "person": "3 Dönges, Torben"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "58:48",
+     "stand": "23:26",
+     "ereignis": "7m mit Tor",
+     "person": "19 Neul, Fabian"
+    },
+    {
+     "seite": "Heim",
+     "zeit": "59:30",
+     "stand": "24:26",
+     "ereignis": "Tor",
+     "person": "70 Träger, Christoph"
+    },
+    {
+     "seite": "Gast",
+     "zeit": "59:46",
+     "stand": "24:27",
+     "ereignis": "Tor",
+     "person": "14 Thyssen, Laurens"
+    }
+   ],
+   "ergebnis": "24:27",
+   "halbzeit": "10:14",
+   "ort": "Sporthalle Holzheim"
   }
  }
 }
