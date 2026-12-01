@@ -1,0 +1,891 @@
+{
+ "meeting": "8256622",
+ "teams": [
+  {
+   "name": "TV Hersfeld",
+   "spieler": [
+    {
+     "nr": 2,
+     "name": "Sauerbier, Theo",
+     "tore": 5,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 1,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 5,
+     "name": "Rehberg, Felix",
+     "tore": 5,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    },
+    {
+     "nr": 7,
+     "name": "Hasselbach, Julius Max",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    },
+    {
+     "nr": 10,
+     "name": "Berz, Jan-Uwe",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 1,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 14,
+     "name": "Lüder genannt Lühr, Jonas",
+     "tore": 4,
+     "7m_tore": 2,
+     "7m_versuche": 2,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    },
+    {
+     "nr": 15,
+     "name": "Ley, Julian",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 2,
+     "rot": 0
+    },
+    {
+     "nr": 16,
+     "name": "Voß, Yannik",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 22,
+     "name": "Hüter, Noah",
+     "tore": 3,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    },
+    {
+     "nr": 23,
+     "name": "Becker, Kay",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 24,
+     "name": "Kürten, Niklas",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 25,
+     "name": "Wiegel, Sven",
+     "tore": 3,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 33,
+     "name": "Reinhardt, Fynn",
+     "tore": 5,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 34,
+     "name": "Reinhardt, Lasse",
+     "tore": 5,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    },
+    {
+     "nr": 35,
+     "name": "Kümmel, Robin",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 76,
+     "name": "Thole, Julian",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "name": "TV Petterweil",
+   "spieler": [
+    {
+     "nr": 2,
+     "name": "Köpler, Henry",
+     "tore": 1,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 2,
+     "rot": 0
+    },
+    {
+     "nr": 4,
+     "name": "Henneberger, Jonas",
+     "tore": 8,
+     "7m_tore": 5,
+     "7m_versuche": 6,
+     "gelb": 0,
+     "zeitstrafen": 2,
+     "rot": 0
+    },
+    {
+     "nr": 12,
+     "name": "Gutknecht, Philipp Daniel",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 14,
+     "name": "Pfeiffer, Benedikt",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 15,
+     "name": "Ergül, Mika",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 22,
+     "name": "Koffler, Jonas",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    },
+    {
+     "nr": 28,
+     "name": "Pape, Björn",
+     "tore": 2,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 1,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 31,
+     "name": "Asam, Maximilian",
+     "tore": 3,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 32,
+     "name": "Stahl, Felix",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 34,
+     "name": "Habenicht, Martin",
+     "tore": 5,
+     "7m_tore": 1,
+     "7m_versuche": 2,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 37,
+     "name": "Wassberg, Florian Lars",
+     "tore": 2,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 44,
+     "name": "Rudolf, Jacob",
+     "tore": 1,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 0,
+     "rot": 0
+    },
+    {
+     "nr": 55,
+     "name": "Pletz, Stephan",
+     "tore": 4,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 0,
+     "zeitstrafen": 1,
+     "rot": 0
+    },
+    {
+     "nr": 63,
+     "name": "Burkert, Laurin Aaron",
+     "tore": 0,
+     "7m_tore": 0,
+     "7m_versuche": 0,
+     "gelb": 1,
+     "zeitstrafen": 0,
+     "rot": 0
+    }
+   ]
+  }
+ ],
+ "verlauf": [
+  {
+   "seite": "Gast",
+   "zeit": "01:14",
+   "stand": "0:0",
+   "ereignis": "7m ohne Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "02:59",
+   "stand": "1:0",
+   "ereignis": "Tor",
+   "person": "5 Rehberg, Felix"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "04:45",
+   "stand": "",
+   "ereignis": "Verwarnung",
+   "person": "2 Sauerbier, Theo"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "04:54",
+   "stand": "1:1",
+   "ereignis": "7m mit Tor",
+   "person": "34 Habenicht, Martin"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "05:46",
+   "stand": "2:1",
+   "ereignis": "Tor",
+   "person": "5 Rehberg, Felix"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "07:23",
+   "stand": "3:1",
+   "ereignis": "Tor",
+   "person": "33 Reinhardt, Fynn"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "08:05",
+   "stand": "3:2",
+   "ereignis": "Tor",
+   "person": "28 Pape, Björn"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "08:46",
+   "stand": "3:3",
+   "ereignis": "Tor",
+   "person": "28 Pape, Björn"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "10:15",
+   "stand": "4:3",
+   "ereignis": "7m mit Tor",
+   "person": "14 Lüder genannt Lühr, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "10:55",
+   "stand": "4:4",
+   "ereignis": "Tor",
+   "person": "34 Habenicht, Martin"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "11:51",
+   "stand": "4:5",
+   "ereignis": "Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "13:28",
+   "stand": "4:6",
+   "ereignis": "Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "14:11",
+   "stand": "",
+   "ereignis": "Verwarnung",
+   "person": "28 Pape, Björn"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "14:28",
+   "stand": "5:6",
+   "ereignis": "7m mit Tor",
+   "person": "14 Lüder genannt Lühr, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "15:16",
+   "stand": "5:7",
+   "ereignis": "Tor",
+   "person": "31 Asam, Maximilian"
+  },
+  {
+   "seite": "",
+   "zeit": "16:52",
+   "stand": "",
+   "ereignis": "Auszeit Heim",
+   "person": ""
+  },
+  {
+   "seite": "Heim",
+   "zeit": "17:57",
+   "stand": "6:7",
+   "ereignis": "Tor",
+   "person": "2 Sauerbier, Theo"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "18:42",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "22 Koffler, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "19:12",
+   "stand": "7:7",
+   "ereignis": "Tor",
+   "person": "5 Rehberg, Felix"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "19:58",
+   "stand": "",
+   "ereignis": "Verwarnung",
+   "person": "B Peschke, Martin"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "20:58",
+   "stand": "7:8",
+   "ereignis": "Tor",
+   "person": "34 Habenicht, Martin"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "21:45",
+   "stand": "8:8",
+   "ereignis": "Tor",
+   "person": "34 Reinhardt, Lasse"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "22:41",
+   "stand": "8:9",
+   "ereignis": "Tor",
+   "person": "31 Asam, Maximilian"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "25:25",
+   "stand": "9:9",
+   "ereignis": "Tor",
+   "person": "25 Wiegel, Sven"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "26:38",
+   "stand": "10:9",
+   "ereignis": "Tor",
+   "person": "14 Lüder genannt Lühr, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "26:40",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "27:28",
+   "stand": "11:9",
+   "ereignis": "Tor",
+   "person": "22 Hüter, Noah"
+  },
+  {
+   "seite": "",
+   "zeit": "27:53",
+   "stand": "",
+   "ereignis": "Auszeit Gast",
+   "person": ""
+  },
+  {
+   "seite": "Gast",
+   "zeit": "29:53",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "2 Köpler, Henry"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "30:00",
+   "stand": "12:9",
+   "ereignis": "Tor",
+   "person": "33 Reinhardt, Fynn"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "30:33",
+   "stand": "13:9",
+   "ereignis": "Tor",
+   "person": "2 Sauerbier, Theo"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "31:57",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "32:04",
+   "stand": "14:9",
+   "ereignis": "Tor",
+   "person": "5 Rehberg, Felix"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "32:26",
+   "stand": "14:10",
+   "ereignis": "Tor",
+   "person": "31 Asam, Maximilian"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "33:17",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "7 Hasselbach, Julius Max"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "33:24",
+   "stand": "14:10",
+   "ereignis": "7m ohne Tor",
+   "person": "34 Habenicht, Martin"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "34:27",
+   "stand": "14:11",
+   "ereignis": "Tor",
+   "person": "44 Rudolf, Jacob"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "35:19",
+   "stand": "15:11",
+   "ereignis": "Tor",
+   "person": "34 Reinhardt, Lasse"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "36:24",
+   "stand": "15:12",
+   "ereignis": "7m mit Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "36:27",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "76 Thole, Julian"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "37:07",
+   "stand": "16:12",
+   "ereignis": "Tor",
+   "person": "5 Rehberg, Felix"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "37:13",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "15 Ley, Julian"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "38:20",
+   "stand": "17:12",
+   "ereignis": "Tor",
+   "person": "33 Reinhardt, Fynn"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "40:31",
+   "stand": "18:12",
+   "ereignis": "Tor",
+   "person": "33 Reinhardt, Fynn"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "41:15",
+   "stand": "19:12",
+   "ereignis": "Tor",
+   "person": "34 Reinhardt, Lasse"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "42:14",
+   "stand": "20:12",
+   "ereignis": "Tor",
+   "person": "34 Reinhardt, Lasse"
+  },
+  {
+   "seite": "",
+   "zeit": "42:18",
+   "stand": "",
+   "ereignis": "Auszeit Gast",
+   "person": ""
+  },
+  {
+   "seite": "Gast",
+   "zeit": "43:14",
+   "stand": "20:13",
+   "ereignis": "Tor",
+   "person": "55 Pletz, Stephan"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "43:30",
+   "stand": "21:13",
+   "ereignis": "Tor",
+   "person": "2 Sauerbier, Theo"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "43:56",
+   "stand": "",
+   "ereignis": "Verwarnung",
+   "person": "63 Burkert, Laurin Aaron"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "44:35",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "34 Reinhardt, Lasse"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "44:38",
+   "stand": "21:14",
+   "ereignis": "7m mit Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "45:06",
+   "stand": "22:14",
+   "ereignis": "Tor",
+   "person": "2 Sauerbier, Theo"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "45:36",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "5 Rehberg, Felix"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "45:36",
+   "stand": "",
+   "ereignis": "Verwarnung",
+   "person": "10 Berz, Jan-Uwe"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "45:41",
+   "stand": "22:15",
+   "ereignis": "7m mit Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "46:32",
+   "stand": "22:16",
+   "ereignis": "Tor",
+   "person": "2 Köpler, Henry"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "46:58",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "2 Köpler, Henry"
+  },
+  {
+   "seite": "",
+   "zeit": "46:58",
+   "stand": "",
+   "ereignis": "Auszeit Heim",
+   "person": ""
+  },
+  {
+   "seite": "Heim",
+   "zeit": "47:17",
+   "stand": "23:16",
+   "ereignis": "Tor",
+   "person": "2 Sauerbier, Theo"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "48:51",
+   "stand": "23:17",
+   "ereignis": "Tor",
+   "person": "55 Pletz, Stephan"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "49:33",
+   "stand": "24:17",
+   "ereignis": "Tor",
+   "person": "34 Reinhardt, Lasse"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "50:44",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "15 Ley, Julian"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "50:49",
+   "stand": "24:18",
+   "ereignis": "7m mit Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "51:36",
+   "stand": "24:19",
+   "ereignis": "Tor",
+   "person": "34 Habenicht, Martin"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "52:17",
+   "stand": "24:20",
+   "ereignis": "Tor",
+   "person": "34 Habenicht, Martin"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "52:37",
+   "stand": "25:20",
+   "ereignis": "Tor",
+   "person": "25 Wiegel, Sven"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "52:49",
+   "stand": "25:21",
+   "ereignis": "Tor",
+   "person": "37 Wassberg, Florian Lars"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "53:46",
+   "stand": "25:22",
+   "ereignis": "Tor",
+   "person": "55 Pletz, Stephan"
+  },
+  {
+   "seite": "",
+   "zeit": "53:50",
+   "stand": "",
+   "ereignis": "Auszeit Heim",
+   "person": ""
+  },
+  {
+   "seite": "Heim",
+   "zeit": "54:10",
+   "stand": "26:22",
+   "ereignis": "Tor",
+   "person": "33 Reinhardt, Fynn"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "54:21",
+   "stand": "26:23",
+   "ereignis": "Tor",
+   "person": "37 Wassberg, Florian Lars"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "54:50",
+   "stand": "27:23",
+   "ereignis": "Tor",
+   "person": "22 Hüter, Noah"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "55:15",
+   "stand": "27:24",
+   "ereignis": "Tor",
+   "person": "4 Henneberger, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "56:33",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "22 Hüter, Noah"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "56:50",
+   "stand": "27:25",
+   "ereignis": "Tor",
+   "person": "55 Pletz, Stephan"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "57:12",
+   "stand": "28:25",
+   "ereignis": "Tor",
+   "person": "25 Wiegel, Sven"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "57:47",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "55 Pletz, Stephan"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "57:47",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "B Peschke, Martin"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "58:47",
+   "stand": "29:25",
+   "ereignis": "Tor",
+   "person": "22 Hüter, Noah"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "59:16",
+   "stand": "30:25",
+   "ereignis": "Tor",
+   "person": "14 Lüder genannt Lühr, Jonas"
+  },
+  {
+   "seite": "Heim",
+   "zeit": "59:44",
+   "stand": "",
+   "ereignis": "2 Minuten",
+   "person": "14 Lüder genannt Lühr, Jonas"
+  },
+  {
+   "seite": "Gast",
+   "zeit": "59:46",
+   "stand": "30:26",
+   "ereignis": "7m mit Tor",
+   "person": "4 Henneberger, Jonas"
+  }
+ ],
+ "ergebnis": "30:26",
+ "halbzeit": "12:9",
+ "ort": "Geistalhalle"
+}

@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T02:44+00:00",
+ "aktualisiert": "2026-12-01T06:52+00:00",
  "mannschaft": "HSG Pohlheim",
  "liga": "Regionalliga Männer Hessen 2026/27",
  "live_ticker_url": "https://hbde-live.liga.nu/nuScoreLive/#/groups/492640",
@@ -289,7 +289,7 @@
    "gast": "HSG Breckenh./Wallau/Massenh.",
    "ergebnis": "24:27",
    "meeting": "8256641",
-   "genehmigt": false,
+   "genehmigt": true,
    "halbzeit": "10:14",
    "ort": "Sporthalle Holzheim"
   },
